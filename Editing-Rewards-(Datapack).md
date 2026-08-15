@@ -2,7 +2,7 @@ Reward Bag contents use normal Minecraft 1.21.1 loot tables.
 
 ## Download
 
-- [Download the ready-to-edit ZIP](../docs/templates/Datapack/cobblecoop-template.zip)
+- [Download the ready-to-edit ZIP](../main/docs/templates/Datapack/README.md)
 - [Browse the template files](../docs/templates/Datapack/cobblecoop-template)
 - [Read the complete datapack guide](../docs/templates/Datapack/README.md)
 
