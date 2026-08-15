@@ -1,6 +1,6 @@
 # CobbleCoop Wiki
 
-This is the quick configuration guide for CobbleCoop
+This is the quick configuration guide for CobbleCoop 1.5.0.
 
 ## Start here
 
@@ -9,7 +9,7 @@ This is the quick configuration guide for CobbleCoop
 - [[Handicaps and Randomizers|Handicaps]]
 - [[Battle Presets|Battle-Presets]]
 - [[Reward System|Rewards]]
-- [[Editing Rewards|Editing-Rewards-(Datapack)]]
+- [[Reward Datapacks|Reward-Datapacks]]
 - [[Commands and Debug|Commands-and-Debug]]
 - [[Compatibility and Troubleshooting|Compatibility-and-Troubleshooting]]
 
