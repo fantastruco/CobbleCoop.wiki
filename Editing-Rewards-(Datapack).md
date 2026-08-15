@@ -1,5 +1,3 @@
-# Reward Datapacks
-
 Reward Bag contents use normal Minecraft 1.21.1 loot tables.
 
 ## Download
