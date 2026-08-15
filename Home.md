@@ -1,6 +1,6 @@
 # CobbleCoop Wiki
 
-This is the quick configuration guide for CobbleCoop 1.5.0.
+This is the quick configuration guide for CobbleCoop
 
 ## Start here
 
